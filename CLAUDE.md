@@ -64,7 +64,7 @@ Keep the token list honest: unused custom properties were removed once the rules
 - `.dateline` / `.entry-role` / `.entry-link` / `.rail-links` — the metadata register: uppercase `0.75rem`, `letter-spacing: 0.1em`. Links are accent; dateline and roles are `--ink-mute`.
 - `.entries` / `.entry-title` + `.entry-role` + `.entry-body` — one job or engagement per `<article>`, stacked at `gap: 1.375rem`.
 - "Now" holds client work (The Outlaw Ocean Project, NetHope, the fractional practice); UMD, the Maryland council, and Treasury sit under "Teaching & public service". All entries are the same size; The Outlaw Ocean Project is one job among several, so don't give it a larger treatment.
-- `.prose` — running copy inside a section, held to `42rem`. `.prose strong` is the lead-in ("Earlier — ").
+- `.prose` — running copy inside a section, held to `42rem`. `.prose strong` is the lead-in ("Other — ").
 - `.entry-link` — uppercase accent link with a trailing arrow (a CSS `::after`, not an SVG).
 
 `work/bait-to-plate/index.html` still uses the older `.container` / `.item-list` / `.item` / `.row-list` vocabulary. It was left alone; the two pages no longer share class names, only tokens.
