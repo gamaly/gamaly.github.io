@@ -141,6 +141,20 @@
       margin-bottom: 1.5rem;
     }
 
+    /* Profile links, under the name so they aren't left to the page's end. */
+    .rail-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.375rem 1.25rem;
+      font-family: var(--meta);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 1.5rem;
+    }
+    .rail-links a { color: var(--accent); }
+
     .intro {
       font-size: 0.9375rem;
       line-height: 1.6;
@@ -293,29 +307,6 @@
       color: var(--ink);
     }
 
-    /* ── Footer ── */
-    .footer {
-      grid-column: 1 / -1;
-      margin-top: 1rem;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 0.5rem 1.25rem;
-      font-family: var(--meta);
-      font-size: 0.75rem;
-      font-weight: 600;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--ink-mute);
-    }
-    .footer a {
-      color: var(--ink-soft);
-      background-image: linear-gradient(var(--rule), var(--rule));
-    }
-    .footer a:hover {
-      color: var(--accent);
-      background-image: linear-gradient(var(--accent), var(--accent));
-    }
   </style>
   <script type="application/ld+json">
 {
@@ -390,7 +381,6 @@
   ],
   "sameAs": [
     "https://www.linkedin.com/in/gregmaly/",
-    "https://bsky.app/profile/gmaly.bsky.social",
     "https://gregmaly.substack.com/"
   ]
 }
@@ -403,6 +393,10 @@
       <img class="portrait" src="icons/greg-maly.jpg" alt="Greg Maly" width="800" height="800">
       <p class="dateline">Takoma Park, Maryland</p>
       <h1 class="name">Greg Maly</h1>
+      <p class="rail-links">
+        <a href="https://gregmaly.substack.com/">Substack</a>
+        <a href="https://www.linkedin.com/in/gregmaly/">LinkedIn</a>
+      </p>
       <p class="intro">I build data and AI products that connect scattered records, so that journalists, governments, and aid organizations can see what happened and act on it. I also work as a fractional CTO and Chief AI Officer for mission-driven organizations, and I am available for new engagements.</p>
       <p class="intro">Currently, I am the part-time AI &amp; Data Science Editor at The Outlaw Ocean Project and the Digital Products and Data Science Advisor for <a href="https://nethope.org/">NetHope</a>.</p>
       <p class="intro">At Outlaw Ocean, I architected much of the data infrastructure and the machine learning and natural language processing pipelines behind <a href="https://baittoplate.theoutlawocean.com/">Bait to Plate</a>, a database that traces seafood from fishing vessel to retail shelf and links hundreds of thousands of entities across more than 100 countries to documented crimes and labor abuses. It launched in October 2026 with the Project&rsquo;s <a href="https://foodforfeed.theoutlawocean.com/">Food for Feed</a> investigation and was featured in <a href="https://www.nytimes.com/interactive/2026/10/08/magazine/farm-raised-fish-aquaculture-overfishing.html">The New York Times Magazine</a>.</p>
@@ -522,13 +516,6 @@
       </section>
 
     </div>
-
-    <footer class="footer">
-      <span>Takoma Park, MD</span>
-      <a href="https://www.linkedin.com/in/gregmaly/">LinkedIn</a>
-      <a href="https://bsky.app/profile/gmaly.bsky.social">Bluesky</a>
-      <a href="https://gregmaly.substack.com/">Substack</a>
-    </footer>
 
   </main>
 
