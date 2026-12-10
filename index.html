@@ -177,6 +177,19 @@
       margin-bottom: 1.25rem;
     }
 
+    /* Sub-heads inside Now: the metadata register in accent, so they read
+       as a step below the section label and apart from the grey roles. */
+    .subsection-label {
+      font-family: var(--meta);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 1rem;
+    }
+    .entries + .subsection-label { margin-top: 2.75rem; }
+
     .entries {
       display: flex;
       flex-direction: column;
@@ -408,49 +421,48 @@
 
       <section>
         <h2 class="section-label">Now</h2>
+        <h3 class="subsection-label">Work</h3>
         <div class="entries">
 
           <article>
-            <h3 class="entry-title"><a href="https://theoutlawocean.com/">The Outlaw Ocean Project</a></h3>
+            <h4 class="entry-title"><a href="https://theoutlawocean.com/">The Outlaw Ocean Project</a></h4>
             <p class="entry-role">AI &amp; Data Science Editor, part-time</p>
             <p class="entry-body">Led the integration of data science into investigative journalism. Main data scientist and data product manager of <a href="https://baittoplate.theoutlawocean.com/">Bait to Plate</a> through its launch, architecting much of the data infrastructure and the machine learning and NLP pipelines. The database links hundreds of thousands of ships, manning agencies, aquaculture farms, and brands across more than 100 countries to documented crimes and labor abuses. Launched October 2026 with <a href="https://foodforfeed.theoutlawocean.com/">Food for Feed</a>, an investigation published in more than 55 media outlets worldwide and the cover story of <a href="https://www.nytimes.com/interactive/2026/10/08/magazine/farm-raised-fish-aquaculture-overfishing.html">The New York Times Magazine</a>.</p>
             <p class="entry-links"><a class="entry-link" href="https://www.youtube.com/watch?v=RCcJjUj0CJE" data-video="RCcJjUj0CJE">Watch video</a></p>
           </article>
 
           <article>
-            <h3 class="entry-title"><a href="https://nethope.org/">NetHope</a></h3>
+            <h4 class="entry-title"><a href="https://nethope.org/">NetHope</a></h4>
             <p class="entry-role">Digital Products and Data Science Advisor</p>
             <p class="entry-body">A consortium of global nonprofits that works with technology companies to improve humanitarian, development, and conservation programs.</p>
           </article>
 
           <article>
-            <h3 class="entry-title">Fractional CTO &amp; Chief AI Officer</h3>
+            <h4 class="entry-title">Fractional CTO &amp; Chief AI Officer</h4>
             <p class="entry-role">Independent practice</p>
             <p class="entry-body">Technology and AI leadership for mission-driven organizations, from strategy through building the product. Available for new engagements.</p>
             <p class="entry-links"><a class="entry-link" href="https://www.linkedin.com/in/gregmaly/">Get in touch</a></p>
           </article>
 
         </div>
-      </section>
 
-      <section>
-        <h2 class="section-label">Teaching &amp; public service</h2>
+        <h3 class="subsection-label">Teaching &amp; public service</h3>
         <div class="entries">
 
           <article>
-            <h3 class="entry-title"><a href="https://info.umd.edu/">University of Maryland, College of Information</a></h3>
+            <h4 class="entry-title"><a href="https://info.umd.edu/">University of Maryland, College of Information</a></h4>
             <p class="entry-role">Adjunct Lecturer</p>
             <p class="entry-body">Teaching Data Engineering Methods and Data Preparation for Analytics to master&rsquo;s and undergraduate students.</p>
           </article>
 
           <article>
-            <h3 class="entry-title">Maryland Responsible AI Council</h3>
+            <h4 class="entry-title">Maryland Responsible AI Council</h4>
             <p class="entry-role">Committee Member</p>
             <p class="entry-body">Established by Governor Wes Moore to advise Maryland state agencies on the responsible development and use of AI, from procurement and service delivery to education, healthcare, and transportation, with attention to testing, transparency, accountability, and privacy. Reviewing draft legislation.</p>
           </article>
 
           <article>
-            <h3 class="entry-title">U.S. Department of the Treasury</h3>
+            <h4 class="entry-title">U.S. Department of the Treasury</h4>
             <p class="entry-role">Advisor, Office of Technical Assistance</p>
             <p class="entry-body">Intermittent technology advisory for the department, and implementation with international counterparts.</p>
           </article>
